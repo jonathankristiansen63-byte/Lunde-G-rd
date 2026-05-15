@@ -1,0 +1,691 @@
+<!doctype html>
+<html lang="no">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lunde Gård Engros AS | Frukt, grønt og råvarer til bedrifter</title>
+    <meta
+      name="description"
+      content="Moderne konseptside for Lunde Gård Engros AS: frukt, grønnsaker, bær, lokale varer og effektiv levering til bedriftskunder."
+    />
+    <meta name="theme-color" content="#173f2b" />
+    <link rel="icon" href="./assets/logo.png" />
+    <link rel="stylesheet" href="./styles.css?v=3" />
+    <script defer src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script defer src="./script.js?v=3"></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WholesaleStore",
+        "name": "Lunde Gård Engros AS",
+        "url": "https://www.lunde-gaard.no/",
+        "telephone": "+47 37 19 97 00",
+        "image": "https://www.lunde-gaard.no/files/lundegaard/library/images/logo.png",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Porsveien 50-52",
+          "postalCode": "4994",
+          "addressLocality": "Akland",
+          "addressCountry": "NO"
+        },
+        "openingHours": ["Mo-Th 07:30-15:00", "Fr 07:30-14:00"],
+        "sameAs": [
+          "https://www.instagram.com/",
+          "https://www.facebook.com/",
+          "https://www.linkedin.com/"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#innhold">Hopp til innhold</a>
+
+    <header class="site-header" data-header>
+      <div class="topline">
+        <div class="topline__inner">
+          <span class="status-pill" data-open-status>
+            <span class="status-dot" aria-hidden="true"></span>
+            Sjekker åpningstid
+          </span>
+          <a href="tel:+4737199700"><i data-lucide="phone"></i> 37 19 97 00</a>
+          <a href="mailto:bestilling@lunde-gaard.no"><i data-lucide="mail"></i> bestilling@lunde-gaard.no</a>
+          <span><i data-lucide="building-2"></i> Kun bedriftskunder med organisasjonsnummer</span>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Hovedmeny">
+        <a class="brand" href="#top" aria-label="Lunde Gård Engros AS">
+          <img src="./assets/logo.png" alt="" />
+          <span>Lunde Gård</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-label="Åpne meny" aria-expanded="false" data-nav-toggle>
+          <i data-lucide="menu"></i>
+        </button>
+
+        <div class="nav-links" data-nav-menu>
+          <a href="#produkter">Produkter</a>
+          <a href="#levering">Levering</a>
+          <a href="#om">Om oss</a>
+          <a href="#baerekraft">Bærekraft</a>
+          <a href="#kontakt">Kontakt</a>
+          <a class="nav-cta" href="#bli-kunde">Bli kunde</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="innhold">
+      <section class="hero" id="top" aria-labelledby="hero-title" data-hero>
+        <div class="hero-media" aria-hidden="true">
+          <img class="hero-media__image is-active" src="./assets/hero-fresh.jpg" alt="" data-hero-image />
+          <img class="hero-media__image" src="./assets/customer-bg.jpg" alt="" data-hero-image />
+          <img class="hero-media__image" src="./assets/about-truck.jpg" alt="" data-hero-image />
+        </div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+
+        <div class="hero__inner">
+          <div class="hero-copy">
+            <p class="eyebrow">Grossist for profesjonelle kjøkken, butikker og kantiner</p>
+            <h1 id="hero-title">Lunde Gård Engros AS</h1>
+            <p class="hero-lead">
+              Ferske råvarer, stort sortiment og leveranser som holder tempoet når dagens service starter.
+              Frukt, grønnsaker, bær og lokale varer pakket for bedrifter som bryr seg om kvalitet.
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button--primary" href="#bli-kunde">
+                <span>Bli kunde</span>
+                <i data-lucide="arrow-right"></i>
+              </a>
+              <a class="button button--ghost" href="#produkter">
+                <span>Se produkter</span>
+                <i data-lucide="shopping-basket"></i>
+              </a>
+            </div>
+
+            <div class="hero-stats" aria-label="Nøkkeltall">
+              <div>
+                <strong data-count-to="1996">1996</strong>
+                <span>startet av Anders Lunde</span>
+              </div>
+              <div>
+                <strong data-count-to="4.8" data-decimals="1">4,8</strong>
+                <span>Google-vurdering</span>
+              </div>
+              <div>
+                <strong data-count-to="5">5</strong>
+                <span>leveringsdager i uken</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="hero-panel" aria-label="Dagens råvarefokus">
+            <div class="hero-panel__heading">
+              <span>Råvarefokus</span>
+              <div class="hero-dots" aria-label="Bytt hero-bilde">
+                <button class="is-active" type="button" data-hero-dot="0" aria-label="Vis ferske grønnsaker"></button>
+                <button type="button" data-hero-dot="1" aria-label="Vis lokale beter"></button>
+                <button type="button" data-hero-dot="2" aria-label="Vis kjølebil"></button>
+              </div>
+            </div>
+            <div class="hero-product">
+              <img src="./assets/product-jordbaer.jpg" alt="Jordbær fra produktutvalget" />
+              <div>
+                <b>Bær og frukt</b>
+                <span>Kurv, frys og sesongvarer</span>
+              </div>
+            </div>
+            <div class="hero-product">
+              <img src="./assets/product-agurk.jpg" alt="Agurk fra produktutvalget" />
+              <div>
+                <b>Grønt til service</b>
+                <span>Hele, kuttet og klare valg</span>
+              </div>
+            </div>
+            <div class="hero-product">
+              <img src="./assets/about-truck.jpg" alt="Lunde Gård kjølebil ved lageret" />
+              <div>
+                <b>Kjølebil</b>
+                <span>Mandag til fredag</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <div class="category-ribbon" aria-label="Produktkategorier">
+          <div class="category-ribbon__track">
+            <span>Lokale varer</span>
+            <span>Frukt</span>
+            <span>Grønnsaker</span>
+            <span>Salat</span>
+            <span>Potet</span>
+            <span>Bær</span>
+            <span>Frysevarer</span>
+            <span>Krydderurter</span>
+            <span>Spirer</span>
+            <span>Drikkevarer</span>
+            <span>Kjøtt</span>
+            <span>Fisk og skalldyr</span>
+            <span>Egg</span>
+            <span>Ost og meieri</span>
+            <span>Italiensk</span>
+            <span>Asiatisk mat</span>
+            <span>Varmmat</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro-band" aria-label="Kort introduksjon">
+        <div class="container intro-grid">
+          <div class="intro-copy reveal">
+            <p class="eyebrow">Fra Akland til profesjonelle kjøkken</p>
+            <h2>En grossist som får råvarer til å føles enkelt.</h2>
+          </div>
+          <p class="intro-text reveal">
+            Lunde Gård Engros AS spesialiserer seg på frukt, grønnsaker og bær, med et bredt utvalg
+            av lokale varer, meieri, kjøtt, fisk, frysevarer og spesialprodukter. Nettsiden under er
+            bygget for å gjøre veien fra inspirasjon til bestilling kortere.
+          </p>
+        </div>
+      </section>
+
+      <section class="section products" id="produkter" aria-labelledby="products-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Våre produkter</p>
+            <h2 id="products-title">Alt kjøkkenet trenger, ryddig samlet.</h2>
+            <p>
+              Bruk kategoriene for å finne riktig råvare raskt. Bildene er hentet fra Lunde Gård sitt
+              offentlige produkt- og kategoriutvalg.
+            </p>
+          </div>
+
+          <div class="toolbar reveal" aria-label="Produktfilter">
+            <label class="search">
+              <i data-lucide="search"></i>
+              <span class="sr-only">Søk i varer</span>
+              <input type="search" placeholder="Søk etter frukt, agurk, bær..." data-product-search />
+            </label>
+            <div class="filter-chips" role="list">
+              <button class="chip is-active" type="button" data-filter="all">Alle</button>
+              <button class="chip" type="button" data-filter="frukt">Frukt</button>
+              <button class="chip" type="button" data-filter="gront">Grønt</button>
+              <button class="chip" type="button" data-filter="salat">Salat</button>
+              <button class="chip" type="button" data-filter="bar">Bær</button>
+            </div>
+          </div>
+
+          <div class="category-grid">
+            <button class="category-card reveal is-active" type="button" data-category="lokale">
+              <img src="./assets/category-local.png" alt="Lokale varer" />
+              <span>Lokale varer</span>
+            </button>
+            <button class="category-card reveal" type="button" data-category="frukt">
+              <img src="./assets/category-fruit.jpg" alt="Fruktfat" />
+              <span>Frukt</span>
+            </button>
+            <button class="category-card reveal" type="button" data-category="gront">
+              <img src="./assets/category-vegetables.jpg" alt="Grønnsaker" />
+              <span>Grønnsaker</span>
+            </button>
+            <button class="category-card reveal" type="button" data-category="salat">
+              <img src="./assets/category-salad.jpg" alt="Salat" />
+              <span>Salat</span>
+            </button>
+            <button class="category-card reveal" type="button" data-category="potet">
+              <img src="./assets/category-potato.jpg" alt="Poteter" />
+              <span>Potet</span>
+            </button>
+            <button class="category-card reveal" type="button" data-category="bar">
+              <img src="./assets/category-berries.jpg" alt="Bær" />
+              <span>Bær</span>
+            </button>
+            <button class="category-card reveal" type="button" data-category="urter">
+              <img src="./assets/category-herbs.jpg" alt="Krydderurter" />
+              <span>Krydderurter</span>
+            </button>
+            <button class="category-card reveal" type="button" data-category="spirer">
+              <img src="./assets/category-sprouts.jpg" alt="Spirer og mikrourter" />
+              <span>Spirer og microurter</span>
+            </button>
+            <button class="category-card reveal" type="button" data-category="fisk">
+              <img src="./assets/category-fish.jpg" alt="Fisk og skalldyr" />
+              <span>Fisk og skalldyr</span>
+            </button>
+            <button class="category-card reveal" type="button" data-category="meieri">
+              <img src="./assets/category-dairy.jpg" alt="Ost og meieri" />
+              <span>Ost og meieri</span>
+            </button>
+            <button class="category-card reveal" type="button" data-category="asiatisk">
+              <img src="./assets/category-asian.png" alt="Asiatisk mat" />
+              <span>Asiatisk mat</span>
+            </button>
+            <button class="category-card reveal" type="button" data-category="varmmat">
+              <img src="./assets/category-hotfood.jpg" alt="Varmmat" />
+              <span>Varmmat</span>
+            </button>
+          </div>
+
+          <section class="catalog-stage reveal" id="kategori-visning" aria-live="polite" data-category-stage>
+            <div class="catalog-stage__media">
+              <img src="./assets/category-local.png" alt="Lokale varer" data-category-image />
+              <span data-category-label>Valgt kategori</span>
+            </div>
+            <div class="catalog-stage__copy">
+              <p class="eyebrow">Intern varevisning</p>
+              <h3 data-category-title>Lokale varer</h3>
+              <p data-category-text>
+                Kortreiste råvarer og samarbeidspartnere som gjør menyen mer lokal, mer levende og
+                enklere å selge inn til gjestene.
+              </p>
+              <div class="catalog-tags" data-category-tags></div>
+              <div class="catalog-actions">
+                <a class="button button--primary" href="#bli-kunde">
+                  Be om tilgang
+                  <i data-lucide="arrow-right"></i>
+                </a>
+                <button class="button button--light" type="button" data-next-category>
+                  Neste kategori
+                  <i data-lucide="shuffle"></i>
+                </button>
+              </div>
+            </div>
+            <div class="catalog-products" data-category-products></div>
+          </section>
+
+          <div class="featured-head reveal">
+            <div>
+              <p class="eyebrow">Utvalgte varebilder</p>
+              <h3>Råvarer som selger seg selv.</h3>
+            </div>
+            <button type="button" data-scroll-catalog>
+              Utforsk valgt kategori <i data-lucide="sparkles"></i>
+            </button>
+          </div>
+
+          <div class="product-grid" data-product-grid>
+            <article class="product-card reveal" data-product data-tags="frukt" data-name="ananas sweet frukt">
+              <img src="./assets/product-ananas.jpg" alt="Ananas Sweet" />
+              <div>
+                <span>Frukt</span>
+                <h4>Ananas Sweet</h4>
+                <p>Fargerik frukt til buffet, kantine og dessert.</p>
+              </div>
+            </article>
+            <article class="product-card reveal" data-product data-tags="frukt" data-name="avokado moden frukt">
+              <img src="./assets/product-avokado.jpg" alt="Moden avokado" />
+              <div>
+                <span>Frukt</span>
+                <h4>Avokado moden</h4>
+                <p>Klart for salater, toast og kjøkken som trenger presisjon.</p>
+              </div>
+            </article>
+            <article class="product-card reveal" data-product data-tags="frukt" data-name="banan frukt">
+              <img src="./assets/product-banan.jpg" alt="Banan" />
+              <div>
+                <span>Frukt</span>
+                <h4>Banan</h4>
+                <p>Fast volumvare for kantiner, skolemat og mellommåltid.</p>
+              </div>
+            </article>
+            <article class="product-card reveal" data-product data-tags="frukt" data-name="druer grønne frukt">
+              <img src="./assets/product-druer.jpg" alt="Grønne druer" />
+              <div>
+                <span>Frukt</span>
+                <h4>Druer grønne</h4>
+                <p>Friskt innslag til møtemat, fruktkurv og servering.</p>
+              </div>
+            </article>
+            <article class="product-card reveal" data-product data-tags="gront" data-name="agurk grønnsaker grønt">
+              <img src="./assets/product-agurk.jpg" alt="Agurk" />
+              <div>
+                <span>Grønt</span>
+                <h4>Agurk</h4>
+                <p>Hel, skivet eller ternet - råvare for raske menyer.</p>
+              </div>
+            </article>
+            <article class="product-card reveal" data-product data-tags="gront" data-name="asparges grønn grønnsaker">
+              <img src="./assets/product-asparges.jpg" alt="Grønn asparges" />
+              <div>
+                <span>Grønt</span>
+                <h4>Asparges grønn</h4>
+                <p>Elegant grønt til restaurant, catering og sesongretter.</p>
+              </div>
+            </article>
+            <article class="product-card reveal" data-product data-tags="gront" data-name="brokkoli grønnsaker">
+              <img src="./assets/product-brokkoli.jpg" alt="Brokkoli" />
+              <div>
+                <span>Grønt</span>
+                <h4>Brokkoli</h4>
+                <p>Stabil kvalitet til varmmat, buffet og prep.</p>
+              </div>
+            </article>
+            <article class="product-card reveal" data-product data-tags="salat gront" data-name="salat crispy salat">
+              <img src="./assets/product-salat.jpg" alt="Crispy salat" />
+              <div>
+                <span>Salat</span>
+                <h4>Salat Crispy</h4>
+                <p>Sprø struktur og frisk farge til salatbaren.</p>
+              </div>
+            </article>
+            <article class="product-card reveal" data-product data-tags="bar" data-name="jordbær bær">
+              <img src="./assets/product-jordbaer.jpg" alt="Jordbær" />
+              <div>
+                <span>Bær</span>
+                <h4>Jordbær</h4>
+                <p>Sesongfølelse i kurv, dessert og fruktfat.</p>
+              </div>
+            </article>
+            <article class="product-card reveal" data-product data-tags="bar" data-name="blåbær bær">
+              <img src="./assets/product-blaabaer.jpg" alt="Blåbær" />
+              <div>
+                <span>Bær</span>
+                <h4>Blåbær</h4>
+                <p>Små, tydelige smaksmarkører for bakeri og kjøkken.</p>
+              </div>
+            </article>
+            <article class="product-card reveal" data-product data-tags="bar" data-name="bringebær bær">
+              <img src="./assets/product-bringebaer.jpg" alt="Bringebær" />
+              <div>
+                <span>Bær</span>
+                <h4>Bringebær</h4>
+                <p>Farge og friskhet som løfter tallerkenen.</p>
+              </div>
+            </article>
+            <article class="product-card reveal" data-product data-tags="frukt" data-name="eple gala frukt">
+              <img src="./assets/product-eple.jpg" alt="Eple Gala" />
+              <div>
+                <span>Frukt</span>
+                <h4>Eple Gala</h4>
+                <p>Klassiker for fruktkurver, kantiner og daglig påfyll.</p>
+              </div>
+            </article>
+          </div>
+          <p class="empty-state" data-empty-state hidden>Ingen treff akkurat nå. Prøv et annet søk eller velg "Alle".</p>
+        </div>
+      </section>
+
+      <section class="section delivery" id="levering" aria-labelledby="delivery-title">
+        <div class="container delivery-grid">
+          <div class="delivery-media reveal">
+            <img src="./assets/about-truck.jpg" alt="Lunde Gård kjølebil utenfor lager" />
+            <div class="delivery-badge">
+              <i data-lucide="truck"></i>
+              <span>Kjølebiler mandag til fredag</span>
+            </div>
+          </div>
+          <div class="delivery-copy reveal">
+            <p class="eyebrow">Logistikk</p>
+            <h2 id="delivery-title">Råvarene frem mens de fortsatt kjennes nyplukket.</h2>
+            <p>
+              Lager og administrasjon holder til på Akland i Risør, med avdeling i Oslo. Lunde Gård
+              leverer til kunder i innlandet, langs kysten og på Østlandet, og kombinerer stort
+              sortiment med leveringstider som passer profesjonelle kjøkken.
+            </p>
+            <div class="process-list" aria-label="Slik fungerer bestilling">
+              <div>
+                <span>01</span>
+                <b>Velg sortiment</b>
+                <p>Fersk frukt, grønt, bær, lokale varer og spesialkategorier.</p>
+              </div>
+              <div>
+                <span>02</span>
+                <b>Bestill digitalt</b>
+                <p>Registrerte kunder kan handle i nettbutikken og se ordrehistorikk.</p>
+              </div>
+              <div>
+                <span>03</span>
+                <b>Motta varene</b>
+                <p>Kjølebiler sørger for god vareflyt gjennom uken.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section proof" aria-labelledby="proof-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Hvorfor velge Lunde Gård</p>
+            <h2 id="proof-title">Bygget for kunder som merker forskjell på god og helt riktig vare.</h2>
+          </div>
+          <div class="proof-grid">
+            <article class="proof-card reveal">
+              <i data-lucide="leaf"></i>
+              <h3>Lokalt når det teller</h3>
+              <p>Flere lokale samarbeidspartnere og kortreiste varer i sortimentet.</p>
+            </article>
+            <article class="proof-card reveal">
+              <i data-lucide="badge-check"></i>
+              <h3>Kvalitet hver dag</h3>
+              <p>Dedikerte medarbeidere og rutiner for råvarer som skal holde nivået.</p>
+            </article>
+            <article class="proof-card reveal">
+              <i data-lucide="shopping-cart"></i>
+              <h3>Stort B2B-utvalg</h3>
+              <p>Frukt, grønt, bær, egg, meieri, kjøtt, fisk, fastfood og mer.</p>
+            </article>
+            <article class="proof-card reveal">
+              <i data-lucide="clock-3"></i>
+              <h3>Rask hverdag</h3>
+              <p>Nettbutikk, ordrehistorikk og vareflyt laget for gjentatt bestilling.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section news" aria-labelledby="news-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Aktuelt</p>
+            <h2 id="news-title">Samme innhold som kundene leter etter, løftet frem tidligere.</h2>
+          </div>
+          <div class="news-grid">
+            <a class="news-card reveal" href="https://www.lunde-gaard.no/nyheter" target="_blank" rel="noreferrer">
+              <img src="./assets/local-farming.png" alt="Støtt det lokale landbruket" />
+              <div>
+                <span>Lokalt</span>
+                <h3>Støtt det lokale landbruket</h3>
+              </div>
+            </a>
+            <a class="news-card reveal" href="https://www.lunde-gaard.no/nyheter" target="_blank" rel="noreferrer">
+              <img src="./assets/healthy-choice.png" alt="Sunne valg bør være enkle valg" />
+              <div>
+                <span>Inspirasjon</span>
+                <h3>Sunne valg bør være enkle valg</h3>
+              </div>
+            </a>
+            <a class="news-card reveal" href="https://www.lunde-gaard.no/handle-hos-oss/barekraft" target="_blank" rel="noreferrer">
+              <img src="./assets/environment.jpg" alt="Miljøfyrtårn" />
+              <div>
+                <span>Bærekraft</span>
+                <h3>Miljøfyrtårn og ansvarlig drift</h3>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section sustainability" id="baerekraft" aria-labelledby="sustain-title">
+        <div class="container sustainability-grid">
+          <div class="sustain-copy reveal">
+            <p class="eyebrow">Bærekraft</p>
+            <h2 id="sustain-title">Sunnere valg, smartere drift og mindre svinn.</h2>
+            <p>
+              Lunde Gård jobber aktivt med miljø- og bærekraftstiltak, blant annet fornybare
+              energikilder, redusert avfall og ansvarlig ressursbruk. Det gjør kvaliteten bedre for
+              både kundene, lokalsamfunnet og naturen rundt.
+            </p>
+            <div class="sustain-list">
+              <span><i data-lucide="recycle"></i> Redusert avfall</span>
+              <span><i data-lucide="sun"></i> Fornybar energi</span>
+              <span><i data-lucide="shield-check"></i> Sertifiseringer</span>
+            </div>
+          </div>
+          <div class="sustain-image reveal">
+            <img src="./assets/customer-bg.jpg" alt="Lokale rotgrønnsaker" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="om" aria-labelledby="about-title">
+        <div class="container about-grid">
+          <div class="about-copy reveal">
+            <p class="eyebrow">Om oss</p>
+            <h2 id="about-title">Fra gårdsnavn til erfaren grossist.</h2>
+            <p>
+              Lunde Gård Engros startet i 1996 av Anders Lunde. I dag er virksomheten en erfaren
+              grossist med fokus på ferske, fine og gode råvarer, konkurransedyktige priser og kunder
+              som skal føle seg godt ivaretatt.
+            </p>
+            <div class="timeline">
+              <div>
+                <span>1996</span>
+                <p>Oppstart med tydelig spesialisering på frukt, grønt og bær.</p>
+              </div>
+              <div>
+                <span>I dag</span>
+                <p>Hovedlager i Akland, avdeling i Oslo og leveranser til små og store kunder.</p>
+              </div>
+            </div>
+          </div>
+          <div class="about-gallery reveal">
+            <img class="about-gallery__wide" src="./assets/about-truck.jpg" alt="Lunde Gård lastebil ved lageret" />
+            <img src="./assets/about-warehouse.jpg" alt="Lokal dyrking og jordbærplanter" />
+            <img src="./assets/category-local.png" alt="Lokale varer fra Lunde Gård" />
+          </div>
+        </div>
+      </section>
+
+      <section class="customer-cta" id="bli-kunde" aria-labelledby="customer-title">
+        <div class="customer-cta__media" aria-hidden="true">
+          <img src="./assets/category-vegetables.jpg" alt="" />
+        </div>
+        <div class="container customer-grid">
+          <div class="customer-copy reveal">
+            <p class="eyebrow">Bli kunde</p>
+            <h2 id="customer-title">Klar for bedre råvareflyt?</h2>
+            <p>
+              Lunde Gård Engros AS selger kun til bedriftskunder. Alle kunder må ha organisasjonsnummer
+              og være registrert i Brønnøysundregisteret.
+            </p>
+            <div class="customer-actions">
+              <a class="button button--primary" href="https://www.lunde-gaard.no/handle-hos-oss/handle-hos-oss" target="_blank" rel="noreferrer">
+                Registrer hos Lunde Gård
+                <i data-lucide="external-link"></i>
+              </a>
+              <a class="button button--ghost" href="tel:+4737199700">
+                Ring 37 19 97 00
+                <i data-lucide="phone"></i>
+              </a>
+            </div>
+          </div>
+
+          <form class="lead-form reveal" data-lead-form>
+            <div class="form-head">
+              <h3>Send en rask forespørsel</h3>
+              <span>Åpner e-postkladd</span>
+            </div>
+            <label>
+              Firmanavn
+              <input name="company" autocomplete="organization" required placeholder="Restaurant, butikk eller kantine" />
+            </label>
+            <label>
+              Organisasjonsnummer
+              <input name="org" inputmode="numeric" autocomplete="off" required placeholder="9 sifre" />
+            </label>
+            <label>
+              E-post
+              <input name="email" type="email" autocomplete="email" required placeholder="navn@firma.no" />
+            </label>
+            <label>
+              Telefon
+              <input name="phone" type="tel" autocomplete="tel" placeholder="Valgfritt" />
+            </label>
+            <label class="form-full">
+              Hva trenger dere?
+              <textarea name="message" rows="4" placeholder="Fortell kort om varetyper, leveringssted og volum."></textarea>
+            </label>
+            <button class="button button--primary form-full" type="submit">
+              Send forespørsel
+              <i data-lucide="send"></i>
+            </button>
+            <p class="form-status" data-form-status aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section contact" id="kontakt" aria-labelledby="contact-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Kontakt</p>
+            <h2 id="contact-title">To avdelinger, ett nummer.</h2>
+            <p>Ring kundeservice, send bestilling på e-post eller besøk avdelingen som passer deg.</p>
+          </div>
+
+          <div class="contact-grid">
+            <article class="contact-card reveal">
+              <div class="contact-card__icon"><i data-lucide="map-pin"></i></div>
+              <h3>Lunde Gård Akland</h3>
+              <p>Porsveien 50-52<br />4994 Akland</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Porsveien%2050-52%204994%20Akland" target="_blank" rel="noreferrer">
+                Åpne kart <i data-lucide="external-link"></i>
+              </a>
+            </article>
+            <article class="contact-card reveal">
+              <div class="contact-card__icon"><i data-lucide="building-2"></i></div>
+              <h3>Avdeling Oslo</h3>
+              <p>Breivollveien 25<br />0668 Oslo</p>
+              <a href="mailto:bestilling.oslo@lunde-gaard.no">
+                bestilling.oslo@lunde-gaard.no <i data-lucide="mail"></i>
+              </a>
+            </article>
+            <article class="contact-card reveal">
+              <div class="contact-card__icon"><i data-lucide="clock"></i></div>
+              <h3>Kontortider</h3>
+              <p>Mandag-torsdag 07:30-15:00<br />Fredag 07:30-14:00</p>
+              <a href="tel:+4737199700">
+                37 19 97 00 <i data-lucide="phone"></i>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="footer-brand" href="#top">
+            <img src="./assets/logo.png" alt="" />
+            <span>Lunde Gård Engros AS</span>
+          </a>
+          <p>
+            Konseptside bygget med offentlig innhold og bildeassets fra Lunde Gård sitt nettsted.
+          </p>
+        </div>
+        <div>
+          <h2>Snarveier</h2>
+          <a href="#produkter">Produkter</a>
+          <a href="#levering">Levering</a>
+          <a href="#bli-kunde">Bli kunde</a>
+          <a href="#kontakt">Kontakt</a>
+        </div>
+        <div>
+          <h2>Offisielle sider</h2>
+          <a href="https://www.lunde-gaard.no/nettbutikk" target="_blank" rel="noreferrer">Nettbutikk</a>
+          <a href="https://www.lunde-gaard.no/handle-hos-oss/handle-hos-oss" target="_blank" rel="noreferrer">Handle hos oss</a>
+          <a href="https://www.lunde-gaard.no/handle-hos-oss/barekraft" target="_blank" rel="noreferrer">Bærekraft</a>
+          <a href="https://www.lunde-gaard.no/handle-hos-oss/kjopsvilkar-og-leveringsbetingelser" target="_blank" rel="noreferrer">Kjøpsvilkår</a>
+        </div>
+        <div>
+          <h2>Bestilling</h2>
+          <a href="mailto:bestilling@lunde-gaard.no">bestilling@lunde-gaard.no</a>
+          <a href="mailto:bestilling.oslo@lunde-gaard.no">bestilling.oslo@lunde-gaard.no</a>
+          <a href="tel:+4737199700">37 19 97 00</a>
+          <span>Porsveien 50-52, 4994 Akland</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
